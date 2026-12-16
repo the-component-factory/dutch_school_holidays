@@ -1,0 +1,19 @@
+{
+  "domain": "dutch_school_holidays",
+  "name": "Dutch school holidays",
+  "categories": [
+    "productivity_information.calendars_todos"
+  ],
+  "codeowners": [
+    "@joostlek"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/the-component-factory/dutch_school_holidays",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/the-component-factory/dutch_school_holidays/issues",
+  "requirements": [
+    "aiodutch-school-holidays==1.0.0"
+  ],
+  "version": "0.0.0"
+}

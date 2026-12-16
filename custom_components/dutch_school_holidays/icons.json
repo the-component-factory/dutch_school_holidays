@@ -1,0 +1,9 @@
+{
+  "entity": {
+    "calendar": {
+      "school_holidays": {
+        "default": "mdi:school"
+      }
+    }
+  }
+}

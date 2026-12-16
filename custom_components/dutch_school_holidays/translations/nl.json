@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Kies de regio van de schoolvakanties. De regio hangt af van de gemeente van de school. Zie [de regio's op rijksoverheid.nl]({regions_url}).",
+        "data": {
+          "region": "Regio"
+        },
+        "data_description": {
+          "region": "De regio waarvan de kalender de schoolvakanties toont."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kan geen verbinding maken",
+      "unknown": "Onverwachte fout"
+    },
+    "abort": {
+      "already_configured": "Deze regio is al geconfigureerd"
+    }
+  },
+  "selector": {
+    "region": {
+      "options": {
+        "noord": "Noord",
+        "midden": "Midden",
+        "zuid": "Zuid"
+      }
+    }
+  },
+  "device": {
+    "region": {
+      "name": "Schoolvakanties {region}"
+    }
+  },
+  "exceptions": {
+    "update_failed": {
+      "message": "Kan de schoolvakanties niet ophalen van de open data API van de Rijksoverheid."
+    }
+  }
+}
