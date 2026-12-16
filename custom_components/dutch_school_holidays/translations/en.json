@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Select the school holiday region. The region depends on the municipality of the school. See [the regions on rijksoverheid.nl]({regions_url}).",
+        "data": {
+          "region": "Region"
+        },
+        "data_description": {
+          "region": "The region of the school holidays to show in the calendar."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This region is already configured"
+    }
+  },
+  "selector": {
+    "region": {
+      "options": {
+        "noord": "Noord",
+        "midden": "Midden",
+        "zuid": "Zuid"
+      }
+    }
+  },
+  "device": {
+    "region": {
+      "name": "School holidays {region}"
+    }
+  },
+  "exceptions": {
+    "update_failed": {
+      "message": "Failed to fetch the school holidays from the Rijksoverheid open data API."
+    }
+  }
+}
