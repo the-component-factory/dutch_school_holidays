@@ -36,12 +36,16 @@ wheels = [
 
 [[package]]
 name = "aiodutch-school-holidays"
-version = "0.1.0"
-source = { git = "https://github.com/the-component-factory/python-dutch-school-holidays?rev=89fce090a9edc3a037885a28610fee4e1efe7a4f#89fce090a9edc3a037885a28610fee4e1efe7a4f" }
+version = "1.0.0"
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
     { name = "mashumaro" },
     { name = "orjson" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ce/02/24394714f1048ad6e90a16c353e512cd184afbf8d05f1f6c0846c99f08b5/aiodutch_school_holidays-1.0.0.tar.gz", hash = "sha256:bed782cdfdb7ac259617c68093484e0c28fda3ce9ad32a804922cf22419594fc", size = 7586, upload-time = "2026-12-16T18:35:41.334Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/bc/d6/6bbd007bc0bfbfff04d6a4059048f608d1a21d3701ad944b359414af0b20/aiodutch_school_holidays-1.0.0-py3-none-any.whl", hash = "sha256:e107fb01bb0971d62fd4768b66d95ae614faf906c8faa99ef7fe3d69d04468f1", size = 8057, upload-time = "2026-12-16T18:35:40.347Z" },
 ]
 
 [[package]]
@@ -1021,7 +1025,7 @@ dev = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "aiodutch-school-holidays", git = "https://github.com/the-component-factory/python-dutch-school-holidays?rev=89fce090a9edc3a037885a28610fee4e1efe7a4f" },
+    { name = "aiodutch-school-holidays", specifier = "==1.0.0" },
     { name = "mypy", specifier = "==2.4.1" },
     { name = "pytest-cov", specifier = "==7.1.0" },
     { name = "pytest-homeassistant", specifier = "==2026.12.2" },
